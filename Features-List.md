@@ -1,11 +1,6 @@
 # MVP - FEATURE LIST
 Artsy, an [Etsy](https://www.etsy.com/?ref=lgo) clone, is a platform for users/artists to post their digital art designs and creations 
 
-## 1. New account creation, log in, log out, and guest/demo login.
-* Users can sign up, log in, and log out.
-* Users can use a demo login to try the site.
-* Users can't use certain features without logging in (like leave a comment, or post a listing).
-
 ## 2. Listings - Full CRUD
   * get/view created listings
   * create listing
