@@ -1,19 +1,19 @@
 # MVP - FEATURE LIST
 Artsy, an [Etsy](https://www.etsy.com/?ref=lgo) clone, is a platform for users/artists to post their digital art designs and creations 
 
-## 2. Listings - Full CRUD
+## 1. Listings - Full CRUD
   * get/view created listings
   * create listing
   * update created listing title, price and description
   * delete created listing
 
-## 3. Comments - Full CRUD
+## 2. Comments - Full CRUD
   * get/view comments on a listing
   * add/create comments on a listing
   * delete comments
   * update the comments
 
-## 4. Specific Listing Detail
+## 3. Specific Listing Detail
   * get/view listing details
 
 ## Bonus:
