@@ -31,3 +31,47 @@
     * While on any page of the site:
       * I can log out of my account and be redirected to the splash page.
         * So that I can easily log out to keep my information secure.
+
+# Listings 
+## Create Listings
+  * As a logged in user, I want to be able to create new listing for my digital art.
+    * When I'm on the /listings/new page: 
+      * I can enter a title for my Listing, price, URL and description and submit this form.
+        * I should have a new listing displayed dynamically. 
+
+## View Listings
+  * As a logged in user, I can view my created listings and have access to them.
+  * Clicking on a listing will show me a the Listing detail page, endpoint /listings/:id
+
+## Update Listings
+  * As a logged in user, I can update my listings so that I can change the title, price, and description of it.
+  * On the /listings page, there is an edit button next to each listing where upon clicking, I can enter in a new/updated title, price, description in the input field and submit.
+  * Upon submit, the updated listing should be dynamically updated.
+
+## Delete Listings
+  * As a logged in user, I can remove my listings so I can delete and organize
+  * On the /listings page, there is a delete button next to each listing 
+  * Clicking the delete button should dynamically remove the specified listing off the site
+endpoint /listings/:id/delete
+
+# Comments
+## Read
+  * As a user, I can navigate to a specific listing page and view its comments so that I can read comments for that specific art listing.
+  * On the specific listing page there should be a comments section that has a list of comments. 
+  * For each comment, there should be a username, the comment itself, and a timestamp displayed. 
+
+## Create comments
+  * As a logged in user, I can navigate to a specific listing page and add a comment to that listing so that I can express my opinions on the specific listing and let other users read it.
+  * On the specific listing page there should be a "Leave a comment Form" button where I can write and submit my comments.
+  * Upon submission, I should see my comment rendered dynamically
+
+## Update comments
+  * As a logged in user, I can navigate to a specific listing detail page and update my comments for that listing so that I can modify my opinions on the specific listing and let other users read it.
+  * On the specific listing detail page there should be an edit button next to my comments.
+  * When I click on it, it should open up a text area with my original comment text in the input ready to edit.
+  * Upon submission, I should see my comment updated dynamically
+
+## Delete comments
+  * As a logged in user, I can navigate to a specific listing page and delete my comment(s) for that listing so that I can delete my opinions on the specific listing and so other users cannot read it.
+  * On the specific listing page there should be a delete button next to my comment.
+  * When I click on it, I should see the comment dynamically delete
