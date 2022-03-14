@@ -3,10 +3,11 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Listings
  * A logged in user I can create/read/update/delete a listing with visible confirmation without causing a refresh/redirect.
-   * `GET /api/listings`
-   * `POST /api/listings/new`
-   * `PUT /api/listings/:id` 
-   * `DELETE /api/listings/:id`  
+   * `GET /api/browse`
+   * `GET /api/browse/:id`
+   * `POST /api/browse/listing-form`
+   * `PUT /api/browse/:id` 
+   * `DELETE /api/browse/:id`  
 
 ## Comments
  * A logged in user I can create/read/update/delete comment(s) from a specific listings detail page with visible confirmation without causing a refresh/redirect.
