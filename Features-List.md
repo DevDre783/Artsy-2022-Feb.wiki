@@ -4,7 +4,7 @@ Artsy, an [Etsy](https://www.etsy.com/?ref=lgo) clone, is a platform for users/a
 ## 1. Listings - Full CRUD
   * get/view created listings
   * create listing
-  * update created listing title, price and description
+  * update created listing title
   * delete created listing
 
 ## 2. Comments - Full CRUD
