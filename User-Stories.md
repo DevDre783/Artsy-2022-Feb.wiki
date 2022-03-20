@@ -36,29 +36,28 @@
 ## Create Listings
   * As a logged in user, I want to be able to create new listing for my digital art.
     * When I'm on the /listings/new page: 
-      * I can enter a title for my Listing, price, URL and description and submit this form.
-        * I should have a new listing displayed dynamically. 
+      * I can enter a title for my Listing, URL and description and submit this form.
+        * I should have a new listing displayed on the browse page. 
 
 ## View Listings
   * As a logged in user, I can view my created listings and have access to them.
-  * Clicking on a listing will show me a the Listing detail page, endpoint /listings/:id
+  * Clicking on a listing will show me a the Listing detail page, endpoint /browse/:id
 
 ## Update Listings
-  * As a logged in user, I can update my listings so that I can change the title, price, and description of it.
-  * On the /listings page, there is an edit button next to each listing where upon clicking, I can enter in a new/updated title, price, description in the input field and submit.
-  * Upon submit, the updated listing should be dynamically updated.
+  * As a logged in user, I can update my listings so that I can change the title of it.
+  * On the /browse/:id Listing detail  page, there is an edit button next to the listing title where upon clicking, I can enter in a new/updated title in the input field and submit.
 
 ## Delete Listings
   * As a logged in user, I can remove my listings so I can delete and organize
-  * On the /listings page, there is a delete button next to each listing 
-  * Clicking the delete button should dynamically remove the specified listing off the site
-endpoint /listings/:id/delete
+  * On the /browse/:id page, there is a delete button on the listing 
+  * Clicking the delete button should remove the specified listing off the site
+endpoint /browse/:id/delete
 
 # Comments
 ## Read
   * As a user, I can navigate to a specific listing page and view its comments so that I can read comments for that specific art listing.
   * On the specific listing page there should be a comments section that has a list of comments. 
-  * For each comment, there should be a username, the comment itself, and a timestamp displayed. 
+  * For each comment, there should be a username and the respective comment itself 
 
 ## Create comments
   * As a logged in user, I can navigate to a specific listing page and add a comment to that listing so that I can express my opinions on the specific listing and let other users read it.
@@ -73,5 +72,5 @@ endpoint /listings/:id/delete
 
 ## Delete comments
   * As a logged in user, I can navigate to a specific listing page and delete my comment(s) for that listing so that I can delete my opinions on the specific listing and so other users cannot read it.
-  * On the specific listing page there should be a delete button next to my comment.
+  * On the specific listing page there should be a delete button next to my comments.
   * When I click on it, I should see the comment dynamically delete
