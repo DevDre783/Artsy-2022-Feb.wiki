@@ -19,7 +19,7 @@ Artsy, an [Etsy](https://www.etsy.com/?ref=lgo) clone, is a platform for users/a
 ## Bonus:
 ## Account Profile
   * get/view profile page
-  * view users current listings
+  * edit username
 
 ## Search Listings
   * get specific listing details by searching the listing name
